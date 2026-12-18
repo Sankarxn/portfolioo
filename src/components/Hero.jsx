@@ -66,8 +66,8 @@ export default function Hero() {
           transition={{ duration: 0.5, delay: 0.16 }}
           className="mt-5 max-w-2xl text-base leading-relaxed text-[#5A5A66] sm:text-lg"
         >
-          Landing pages, personal portfolios, speed fixes, and MERN applications built to load
-          quickly and work on every screen.
+          Freelance frontend web developer in Kannur, Kerala—building landing pages, portfolio
+          websites, speed optimizations, and MERN apps.
         </motion.p>
 
         {/* Responsive CTAs */}

@@ -3,7 +3,7 @@
 export const personalInfo = {
   name: 'Sankaran',
   role: 'Frontend Web Developer & Aspiring Software Developer',
-  location: 'Kerala, India',
+  location: 'Kannur, Kerala, India',
   availability: 'Available for Freelance Work',
   education: 'B.Com Finance, Kannur University',
 
@@ -217,9 +217,9 @@ export const processSteps = [
 
 export const faqData = [
   {
-    question: 'What web development services do you offer?',
+    question: 'What web development services do you offer in Kannur and Kerala?',
     answer:
-      'I provide Landing Page Development, Personal Portfolio Development, Website Speed Optimization, HTML & CSS Bug Fixing, and Domain & Hosting Assistance—along with full-stack MERN web applications.',
+      'I provide affordable Landing Page Development, Personal Portfolio Development, Website Speed Optimization, HTML & CSS Bug Fixing, and Domain & Hosting Assistance—along with MERN web applications.',
   },
   {
     question: 'What technologies do you use to build websites and web apps?',
@@ -227,7 +227,7 @@ export const faqData = [
       'I build responsive frontends with HTML5, CSS3, JavaScript, Bootstrap, and React, and full-stack applications like ResortHub using MongoDB, Express.js, React, Node.js, and REST APIs.',
   },
   {
-    question: 'Can you fix layout bugs or speed up an existing website?',
+    question: 'Can you fix layout bugs or optimize website speed in Kerala?',
     answer:
       'Yes. I handle HTML & CSS bug fixing for broken layouts, spacing glitches, and cross-device issues, as well as website speed optimization through image compression, render cleanup, and Core Web Vitals tuning.',
   },
@@ -237,13 +237,13 @@ export const faqData = [
       'Yes. Through Domain & Hosting Assistance, I handle domain and DNS configuration, SSL security setup, and live production deployment so your website launches without technical friction.',
   },
   {
-    question: 'How does your 4-step project workflow work?',
+    question: 'How does your 4-step freelance workflow work?',
     answer:
       'Every project follows four steps: discussing your requirements, planning and designing the layout, developing and testing across devices, and launching with post-launch support. You can start directly on WhatsApp or by email.',
   },
   {
-    question: 'Where are you based, and do you take remote freelance projects?',
+    question: 'Where are you based, and do you work with clients outside Kannur?',
     answer:
-      'I am based in Kerala, India—with a B.Com Finance degree from Kannur University and hands-on web development internship experience—and I work remotely with clients worldwide.',
+      'I am a freelance web developer based in Kannur, Kerala—with a B.Com Finance degree from Kannur University and web development internship experience—working with local businesses in Kannur, clients across Kerala, and remote teams worldwide.',
   },
 ];

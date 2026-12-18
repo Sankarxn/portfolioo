@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sankaran.sankxrdev.workers.dev/sitemap.xml

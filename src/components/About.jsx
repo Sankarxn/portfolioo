@@ -28,7 +28,7 @@ export default function About() {
             >
               <p>
                 I&apos;m <strong className="font-semibold text-[#14141A]">Sankaran</strong>, a
-                Frontend &amp; MERN developer from Kerala with a{' '}
+                freelance Frontend &amp; MERN developer from Kannur, Kerala with a{' '}
                 <strong className="font-semibold text-[#14141A]">
                   B.Com Finance degree from Kannur University
                 </strong>
