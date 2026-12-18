@@ -1,0 +1,98 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg-primary: #FAF8F5;
+  --color-bg-secondary: #F2EFE9;
+  --color-accent: #FF8A50;
+  --color-accent-deep: #D95B1C;
+  --color-text-primary: #14141A;
+  --color-text-secondary: #5A5A66;
+
+  --font-display: "Syne", system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+@layer base {
+  html {
+    background-color: #FAF8F5;
+    color: #14141A;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #FAF8F5;
+    color: #14141A;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  /* Custom sleek scrollbar */
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #FAF8F5;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #D8D3C8;
+    border-radius: 9999px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #FF8A50;
+  }
+
+  /* Accessible keyboard focus indicator */
+  :focus-visible {
+    outline: 2px solid #D95B1C;
+    outline-offset: 3px;
+  }
+}
+
+/* Ambient architectural grid background */
+.bg-grid-pattern {
+  background-image:
+    linear-gradient(to right, rgba(20, 20, 26, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(20, 20, 26, 0.045) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+/* Warm frosted off-white glass card surface */
+.glass-card {
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.9), rgba(244, 240, 233, 0.92));
+  border: 1px solid rgba(20, 20, 26, 0.08);
+  box-shadow: 0 10px 30px -15px rgba(20, 20, 26, 0.08);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+.glass-card-hover {
+  transition: border-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.glass-card-hover:hover {
+  border-color: rgba(255, 138, 80, 0.55);
+  box-shadow: 0 22px 45px -16px rgba(217, 91, 28, 0.16);
+}
+
+/* Warm orange editorial gradient text for off-white surface */
+.text-gradient-accent {
+  background: linear-gradient(135deg, #14141A 5%, #C94E14 55%, #FF8A50 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
