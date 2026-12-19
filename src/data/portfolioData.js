@@ -219,12 +219,12 @@ export const faqData = [
   {
     question: 'What web development services do you offer in Kannur and Kerala?',
     answer:
-      'I provide affordable Landing Page Development, Personal Portfolio Development, Website Speed Optimization, HTML & CSS Bug Fixing, and Domain & Hosting Assistance—along with MERN web applications.',
+      'As an affordable website developer in Kerala, I provide Landing Page Development, Personal Portfolio Development, Website Speed Optimization, HTML & CSS Bug Fixing, and Domain & Hosting Assistance—plus React and MERN web applications.',
   },
   {
-    question: 'What technologies do you use to build websites and web apps?',
+    question: 'What technologies do you use as a React developer in Kerala?',
     answer:
-      'I build responsive frontends with HTML5, CSS3, JavaScript, Bootstrap, and React, and full-stack applications like ResortHub using MongoDB, Express.js, React, Node.js, and REST APIs.',
+      'I build responsive frontends with HTML5, CSS3, JavaScript, Bootstrap, and React, and full-stack applications like ResortHub using MongoDB, Express.js, React, Node.js, and REST APIs for clients across India.',
   },
   {
     question: 'Can you fix layout bugs or optimize website speed in Kerala?',
@@ -237,13 +237,18 @@ export const faqData = [
       'Yes. Through Domain & Hosting Assistance, I handle domain and DNS configuration, SSL security setup, and live production deployment so your website launches without technical friction.',
   },
   {
-    question: 'How does your 4-step freelance workflow work?',
+    question: 'Do you work with clients outside Kerala?',
     answer:
-      'Every project follows four steps: discussing your requirements, planning and designing the layout, developing and testing across devices, and launching with post-launch support. You can start directly on WhatsApp or by email.',
+      'Yes! I work remotely with clients across India and worldwide. All project discussions, updates and deliveries are handled online.',
   },
   {
-    question: 'Where are you based, and do you work with clients outside Kannur?',
+    question: 'Where are you based?',
     answer:
-      'I am a freelance web developer based in Kannur, Kerala—with a B.Com Finance degree from Kannur University and web development internship experience—working with local businesses in Kannur, clients across Kerala, and remote teams worldwide.',
+      "I'm based in Kannur, Kerala, India, and provide website development services entirely online.",
+  },
+  {
+    question: 'How can we discuss a project?',
+    answer:
+      'You can contact me through WhatsApp or email to discuss your requirements, budget and timeline.',
   },
 ];

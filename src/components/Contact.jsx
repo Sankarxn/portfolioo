@@ -169,10 +169,10 @@ export default function Contact({ selectedService }) {
               </div>
               <div>
                 <p className="font-mono text-[11px] font-medium text-[#5A5A66] uppercase">
-                  Location
+                  Service Area
                 </p>
                 <p className="text-sm font-semibold text-[#14141A]">
-                  {personalInfo.location} · Available Worldwide (Remote)
+                  {personalInfo.location} · Online &amp; Remote Worldwide
                 </p>
               </div>
             </div>

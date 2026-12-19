@@ -44,7 +44,7 @@ export default function Services({ onSelectService }) {
           eyebrow="Services"
           title="Focused Web Services with"
           highlight="Clear Outputs."
-          description="Landing pages, portfolio websites, speed optimization, and clean fixes—built in Kannur for clients across Kerala and beyond."
+          description="Affordable web design, landing pages, portfolio websites, speed optimization, and clean fixes—built in Kannur for Kerala and India."
         />
 
         {/* Responsive 5-Card Bento Grid: 1 col (mobile), 2 cols (tablet), 2+3 balanced rows (desktop) */}

@@ -21,8 +21,8 @@ export default function Footer() {
               <span className="text-[#FF8A50]">.</span>
             </a>
             <p className="mt-2 max-w-sm text-sm text-[#5A5A66]">
-              {personalInfo.role} based in {personalInfo.location}. Crafting modern websites and
-              MERN stack applications.
+              {personalInfo.role} in {personalInfo.location} — available online for clients in
+              Kerala &amp; worldwide.
             </p>
           </div>
 

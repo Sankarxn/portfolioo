@@ -28,21 +28,23 @@ export default function About() {
             >
               <p>
                 I&apos;m <strong className="font-semibold text-[#14141A]">Sankaran</strong>, a
-                freelance Frontend &amp; MERN developer from Kannur, Kerala with a{' '}
-                <strong className="font-semibold text-[#14141A]">
-                  B.Com Finance degree from Kannur University
-                </strong>
-                . Because of my commerce background, I focus on what actually matters to your
-                business: clear messaging, fast load times, and layouts that convert visitors into
-                inquiries.
+                freelance web developer based in{' '}
+                <strong className="font-semibold text-[#14141A]">Kannur, Kerala</strong>,
+                specialising in responsive business websites, landing pages and personal
+                portfolios. I work remotely with businesses, startups and professionals across
+                India and worldwide, helping them build a stronger online presence.
               </p>
 
               <p>
-                With a completed{' '}
-                <strong className="font-semibold text-[#14141A]">web development internship</strong>{' '}
-                and full-stack projects like{' '}
-                <strong className="font-semibold text-[#14141A]">ResortHub</strong>, I deliver
-                responsive pages, clean code, and direct communication from brief to launch.
+                Backed by a{' '}
+                <strong className="font-semibold text-[#14141A]">
+                  B.Com Finance degree from Kannur University
+                </strong>
+                , a completed{' '}
+                <strong className="font-semibold text-[#14141A]">web development internship</strong>
+                , and full-stack MERN builds like{' '}
+                <strong className="font-semibold text-[#14141A]">ResortHub</strong>, I focus on fast
+                load times, clean code, and direct communication from brief to launch.
               </p>
             </m.div>
 

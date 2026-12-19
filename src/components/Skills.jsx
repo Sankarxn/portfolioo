@@ -12,7 +12,7 @@ export default function Skills() {
           eyebrow="Skills & Technologies"
           title="A Reliable Full-Stack Toolkit for"
           highlight="Modern Web Builds."
-          description="Focused on proven technologies that keep websites fast, maintainable, and easy to scale as your business grows."
+          description="React developer in Kerala working with proven frontend and MERN technologies built for speed and scale."
           align="center"
         />
 

@@ -49,8 +49,8 @@ export default function Hero() {
 
         {/* Direct, No-Fluff Summary */}
         <p className="mt-5 max-w-2xl text-base leading-relaxed text-[#5A5A66] sm:text-lg">
-          Freelance frontend web developer in Kannur, Kerala—building landing pages, portfolio
-          websites, speed optimizations, and MERN apps.
+          Freelance web developer &amp; website designer in Kannur, Kerala—building fast React
+          apps, landing pages, and portfolio websites for clients across India.
         </p>
 
         {/* Responsive CTAs */}

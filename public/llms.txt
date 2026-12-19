@@ -20,9 +20,10 @@
 - Backend & Database: Node.js, Express.js, MongoDB
 - Education & Experience: B.Com Finance (Kannur University) and completed web development internship
 
-## Contact
+## Contact & Service Area
 
 - Website: https://sankaran.online/
+- Service Area: Kannur, Kerala, India (100% Online & Remote Worldwide)
 - WhatsApp: https://wa.me/917012099077
 - Email: mailto:sankxrdev@gmail.com
 - GitHub: https://github.com/Sankarxn
