@@ -1,4 +1,4 @@
-import { motion } from 'framer-motion';
+import { m } from 'framer-motion';
 import {
   ArrowUpRight,
   CalendarCheck,
@@ -111,7 +111,7 @@ export default function Projects() {
 
         <div className="mt-10 space-y-8 sm:mt-12">
           {projectsData.map((project) => (
-            <motion.article
+            <m.article
               key={project.id}
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
@@ -207,7 +207,7 @@ export default function Projects() {
                   </div>
                 </div>
               </div>
-            </motion.article>
+            </m.article>
           ))}
         </div>
       </div>

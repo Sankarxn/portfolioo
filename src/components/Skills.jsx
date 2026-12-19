@@ -1,4 +1,4 @@
-import { motion } from 'framer-motion';
+import { m } from 'framer-motion';
 import { skillsData } from '../data/portfolioData';
 import SectionHeader from './SectionHeader';
 import { TechLogo } from './TechIcons';
@@ -18,7 +18,7 @@ export default function Skills() {
 
         <div className="mt-12 grid grid-cols-2 gap-4 sm:grid-cols-4 lg:gap-5">
           {skillsData.map((skill, index) => (
-            <motion.div
+            <m.div
               key={skill.id}
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
@@ -45,7 +45,7 @@ export default function Skills() {
                   {skill.role}
                 </p>
               </div>
-            </motion.div>
+            </m.div>
           ))}
         </div>
       </div>

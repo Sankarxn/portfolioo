@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { motion } from 'framer-motion';
+import { m } from 'framer-motion';
 import { Plus } from 'lucide-react';
 import { faqData } from '../data/portfolioData';
 import SectionHeader from './SectionHeader';
@@ -49,7 +49,7 @@ export default function FAQ() {
             const buttonId = `faq-button-${index}`;
 
             return (
-              <motion.article
+              <m.article
                 key={item.question}
                 initial={{ opacity: 0, y: 14 }}
                 whileInView={{ opacity: 1, y: 0 }}
@@ -85,7 +85,7 @@ export default function FAQ() {
                 </h3>
 
                 {/* Kept mounted in DOM for crawler indexability while visually collapsing */}
-                <motion.div
+                <m.div
                   id={panelId}
                   role="region"
                   aria-labelledby={buttonId}
@@ -101,8 +101,8 @@ export default function FAQ() {
                   <p className="border-t border-[#14141A]/[0.07] px-5 pt-3 pb-5 text-sm leading-relaxed text-[#5A5A66] sm:px-6 sm:text-base">
                     {item.answer}
                   </p>
-                </motion.div>
-              </motion.article>
+                </m.div>
+              </m.article>
             );
           })}
         </div>

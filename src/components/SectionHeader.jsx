@@ -1,4 +1,4 @@
-import { motion } from 'framer-motion';
+import { m } from 'framer-motion';
 
 export default function SectionHeader({
   eyebrow,
@@ -11,20 +11,20 @@ export default function SectionHeader({
   const isCenter = align === 'center';
 
   return (
-    <motion.div
+    <m.div
       initial={{ opacity: 0, y: 20 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: '-80px' }}
-      transition={{ duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
+      transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
       className={isCenter ? 'mx-auto max-w-3xl text-center' : 'max-w-3xl'}
     >
       {eyebrow && (
         <div
-          className={`mb-4 inline-flex items-center gap-2 rounded-full border border-[#FF8A50]/40 bg-[#FF8A50]/12 px-3.5 py-1 text-xs font-semibold tracking-wider text-[#C94E14] uppercase font-mono ${
+          className={`mb-4 inline-flex items-center gap-2 rounded-full border border-[#FF8A50]/40 bg-[#FF8A50]/12 px-3.5 py-1 text-xs font-semibold tracking-wider text-[#B3420D] uppercase font-mono ${
             isCenter ? 'justify-center' : ''
           }`}
         >
-          <span className="h-1.5 w-1.5 rounded-full bg-[#FF8A50]" aria-hidden="true" />
+          <span className="h-1.5 w-1.5 rounded-full bg-[#B3420D]" aria-hidden="true" />
           {eyebrow}
         </div>
       )}
@@ -42,6 +42,6 @@ export default function SectionHeader({
           {description}
         </p>
       )}
-    </motion.div>
+    </m.div>
   );
 }

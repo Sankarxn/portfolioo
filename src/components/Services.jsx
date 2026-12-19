@@ -1,4 +1,4 @@
-import { motion } from 'framer-motion';
+import { m } from 'framer-motion';
 import {
   ArrowUpRight,
   Check,
@@ -59,7 +59,7 @@ export default function Services({ onSelectService }) {
                 : 'lg:col-span-2';
 
             return (
-              <motion.article
+              <m.article
                 key={service.id}
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
@@ -114,7 +114,7 @@ export default function Services({ onSelectService }) {
                     />
                   </button>
                 </div>
-              </motion.article>
+              </m.article>
             );
           })}
         </div>

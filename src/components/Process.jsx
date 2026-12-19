@@ -1,4 +1,4 @@
-import { motion } from 'framer-motion';
+import { m } from 'framer-motion';
 import { Code, Compass, MessageSquare, Rocket } from 'lucide-react';
 import { processSteps } from '../data/portfolioData';
 import SectionHeader from './SectionHeader';
@@ -27,7 +27,7 @@ export default function Process() {
           {processSteps.map((item, index) => {
             const Icon = stepIcons[index] || Rocket;
             return (
-              <motion.div
+              <m.div
                 key={item.step}
                 initial={{ opacity: 0, y: 22 }}
                 whileInView={{ opacity: 1, y: 0 }}
@@ -54,7 +54,7 @@ export default function Process() {
                 </div>
 
                 <div className="mt-6 h-0.5 w-12 rounded-full bg-[#14141A]/10 transition-all duration-300 group-hover:w-full group-hover:bg-[#FF8A50]" />
-              </motion.div>
+              </m.div>
             );
           })}
         </div>

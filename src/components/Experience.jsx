@@ -1,4 +1,4 @@
-import { motion } from 'framer-motion';
+import { m } from 'framer-motion';
 import { Briefcase, Compass, GraduationCap } from 'lucide-react';
 import { timelineData } from '../data/portfolioData';
 import SectionHeader from './SectionHeader';
@@ -39,7 +39,7 @@ export default function Experience() {
               const Icon = iconByType[item.type] || Briefcase;
 
               return (
-                <motion.div
+                <m.div
                   key={item.id}
                   initial={{ opacity: 0, x: -16 }}
                   whileInView={{ opacity: 1, x: 0 }}
@@ -87,7 +87,7 @@ export default function Experience() {
                       ))}
                     </div>
                   </div>
-                </motion.div>
+                </m.div>
               );
             })}
           </div>

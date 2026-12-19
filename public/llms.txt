@@ -1,0 +1,30 @@
+# Sankaran — Freelance Web Developer in Kannur, Kerala
+
+> Personal portfolio of Sankaran, a freelance frontend web developer and aspiring software developer based in Kannur, Kerala, India, specializing in fast, responsive websites, landing pages, personal portfolios, website speed optimization, and MERN stack web applications.
+
+## Services
+
+- [Landing Page Development](https://sankaran.online/#services): Conversion-focused single pages for businesses, campaigns, and lead capture.
+- [Personal Portfolio Development](https://sankaran.online/#services): Minimal, custom-designed portfolios for professionals and creators.
+- [Website Speed Optimization](https://sankaran.online/#services): Asset compression, render cleanup, and Core Web Vitals optimization.
+- [HTML & CSS Bug Fixing](https://sankaran.online/#services): Responsive alignment, cross-browser fixes, and maintainable CSS cleanup.
+- [Domain & Hosting Assistance](https://sankaran.online/#services): Domain, DNS, SSL security, and live production deployment support.
+
+## Featured Project
+
+- [ResortHub](https://sankaran.online/#projects): Full-stack MERN web application (MongoDB, Express.js, React, Node.js, REST API) for resort discovery, room availability checks, and stay booking.
+
+## Skills & Background
+
+- Frontend & UI: HTML5, CSS3, JavaScript, Bootstrap, React
+- Backend & Database: Node.js, Express.js, MongoDB
+- Education & Experience: B.Com Finance (Kannur University) and completed web development internship
+
+## Contact
+
+- Website: https://sankaran.online/
+- WhatsApp: https://wa.me/917012099077
+- Email: mailto:sankxrdev@gmail.com
+- GitHub: https://github.com/Sankarxn
+- LinkedIn: https://www.linkedin.com/in/sankr-dev/
+- Instagram: https://www.instagram.com/sankxr.dev/

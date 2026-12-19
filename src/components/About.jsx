@@ -1,4 +1,4 @@
-import { motion } from 'framer-motion';
+import { m } from 'framer-motion';
 import { ArrowUpRight, Briefcase, Code2, Download, GraduationCap } from 'lucide-react';
 import { personalInfo } from '../data/portfolioData';
 import SectionHeader from './SectionHeader';
@@ -19,7 +19,7 @@ export default function About() {
               highlight="Clean Web Execution."
             />
 
-            <motion.div
+            <m.div
               initial={{ opacity: 0, y: 18 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: '-80px' }}
@@ -44,10 +44,10 @@ export default function About() {
                 <strong className="font-semibold text-[#14141A]">ResortHub</strong>, I deliver
                 responsive pages, clean code, and direct communication from brief to launch.
               </p>
-            </motion.div>
+            </m.div>
 
             {/* Clean Action Row */}
-            <motion.div
+            <m.div
               initial={{ opacity: 0, y: 16 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: '-80px' }}
@@ -72,11 +72,11 @@ export default function About() {
                   <span>Resume (PDF)</span>
                 </a>
               )}
-            </motion.div>
+            </m.div>
           </div>
 
           {/* Right Minimal Proof Cards */}
-          <motion.div
+          <m.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: '-80px' }}
@@ -122,7 +122,7 @@ export default function About() {
                 Built ResortHub end-to-end with React, Node, Express &amp; MongoDB.
               </p>
             </div>
-          </motion.div>
+          </m.div>
         </div>
       </div>
     </section>

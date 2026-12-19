@@ -31,7 +31,7 @@ export function SocialLinksList({ showLabels = false }) {
   const activeLinks = personalInfo.socialLinks.filter((social) => Boolean(social.url));
 
   return (
-    <div className="flex flex-wrap items-center gap-2.5">
+    <div className="flex flex-wrap items-center gap-3">
       {activeLinks.map((social) => (
         <a
           key={social.id}
@@ -39,8 +39,8 @@ export function SocialLinksList({ showLabels = false }) {
           target="_blank"
           rel="noopener noreferrer"
           aria-label={`${social.label} profile`}
-          className={`group inline-flex items-center gap-2 rounded-full border border-[#14141A]/12 bg-white/85 text-[#5A5A66] shadow-xs transition-all duration-300 hover:-translate-y-0.5 hover:border-[#FF8A50] hover:text-[#C94E14] ${
-            showLabels ? 'px-4 py-2 text-sm font-medium' : 'p-2.5'
+          className={`group inline-flex min-h-[44px] items-center justify-center gap-2 rounded-full border border-[#14141A]/12 bg-white/90 text-[#5A5A66] shadow-xs transition-all duration-300 hover:-translate-y-0.5 hover:border-[#FF8A50] hover:text-[#B3420D] ${
+            showLabels ? 'px-4 py-2 text-sm font-medium' : 'min-w-[44px] p-2.5'
           }`}
         >
           <SocialBrandIcon id={social.id} className="h-4 w-4" />

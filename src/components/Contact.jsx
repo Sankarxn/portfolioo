@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { motion } from 'framer-motion';
+import { m } from 'framer-motion';
 import {
   ArrowUpRight,
   Check,
@@ -42,9 +42,13 @@ export default function Contact({ selectedService }) {
 
   return (
     <section id="contact" className="relative py-20 sm:py-28">
-      {/* Ambient Background Accent */}
+      {/* Lightweight Radial Glow */}
       <div
-        className="pointer-events-none absolute bottom-0 left-1/2 h-[340px] w-[540px] -translate-x-1/2 rounded-full bg-[#FF8A50]/20 blur-[140px]"
+        className="pointer-events-none absolute bottom-0 left-1/2 h-[340px] w-[540px] -translate-x-1/2 rounded-full"
+        style={{
+          background:
+            'radial-gradient(circle, rgba(255,138,80,0.16) 0%, rgba(255,138,80,0) 70%)',
+        }}
         aria-hidden="true"
       />
 
@@ -59,7 +63,7 @@ export default function Contact({ selectedService }) {
         />
 
         {/* Primary Direct WhatsApp Conversion Card */}
-        <motion.div
+        <m.div
           initial={{ opacity: 0, y: 24 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: '-60px' }}
@@ -71,7 +75,7 @@ export default function Contact({ selectedService }) {
             <p className="font-mono text-xs font-semibold tracking-wider text-[#5A5A66] uppercase">
               Optional: Pick what you need (pre-fills your message)
             </p>
-            <div className="mt-3.5 flex flex-wrap justify-center gap-2">
+            <div className="mt-3.5 flex flex-wrap justify-center gap-2.5">
               {servicesData.map((service) => {
                 const isSelected = chosenTopic === service.title;
                 return (
@@ -81,10 +85,10 @@ export default function Contact({ selectedService }) {
                     onClick={() =>
                       setChosenTopic((prev) => (prev === service.title ? '' : service.title))
                     }
-                    className={`rounded-full border px-3.5 py-1.5 text-xs font-medium transition-all cursor-pointer ${
+                    className={`min-h-[40px] rounded-full border px-3.5 py-1.5 text-xs font-medium transition-all cursor-pointer ${
                       isSelected
-                        ? 'border-[#D95B1C] bg-[#FF8A50]/18 text-[#C94E14]'
-                        : 'border-[#14141A]/12 bg-white/80 text-[#5A5A66] hover:border-[#FF8A50] hover:text-[#14141A]'
+                        ? 'border-[#B3420D] bg-[#FF8A50]/18 text-[#B3420D]'
+                        : 'border-[#14141A]/12 bg-white/90 text-[#5A5A66] hover:border-[#FF8A50] hover:text-[#14141A]'
                     }`}
                   >
                     {service.title}
@@ -94,13 +98,13 @@ export default function Contact({ selectedService }) {
             </div>
           </div>
 
-          {/* Direct WhatsApp Button */}
+          {/* Direct WhatsApp Button (WCAG AA contrast >= 4.5:1) */}
           <div className="mt-8 flex flex-col items-center">
             <a
               href={whatsappUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="group inline-flex items-center justify-center gap-3 rounded-full bg-emerald-600 px-8 py-4 text-base font-bold text-white shadow-xl shadow-emerald-600/20 transition-all duration-300 hover:-translate-y-0.5 hover:bg-emerald-700 sm:px-10 sm:py-5 sm:text-lg"
+              className="group inline-flex min-h-[52px] items-center justify-center gap-3 rounded-full bg-emerald-700 px-8 py-4 text-base font-bold text-white shadow-xl shadow-emerald-700/20 transition-all duration-300 hover:-translate-y-0.5 hover:bg-emerald-800 sm:px-10 sm:py-5 sm:text-lg"
             >
               <MessageCircle className="h-6 w-6" aria-hidden="true" />
               <span>Chat with Me on WhatsApp</span>
@@ -181,7 +185,7 @@ export default function Contact({ selectedService }) {
             </p>
             <SocialLinksList showLabels />
           </div>
-        </motion.div>
+        </m.div>
       </div>
     </section>
   );
